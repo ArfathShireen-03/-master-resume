@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional résumé of Arfath Shireen, MBA student specializing in HR and Finance.">
+<title>Arfath Shireen | Résumé</title>
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #5b6676;
+    --accent: #176b68;
+    --accent-light: #e8f3f1;
+    --line: #dce4e8;
+    --paper: #ffffff;
+    --bg: #edf1f4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    line-height: 1.55;
+  }
+  .page {
+    width: min(900px, 100%);
+    margin: 0 auto;
+    background: var(--paper);
+    box-shadow: 0 12px 38px rgba(25, 42, 55, .10);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  header {
+    padding: 42px 54px 34px;
+    color: white;
+    background: linear-gradient(120deg, #173f4b, #176b68);
+  }
+  h1 {
+    margin: 0 0 7px;
+    font-size: clamp(2rem, 5vw, 2.7rem);
+    line-height: 1.12;
+    letter-spacing: .02em;
+    font-weight: 700;
+  }
+  .headline {
+    margin: 0 0 18px;
+    color: #d9eeeb;
+    font-size: 1.04rem;
+    letter-spacing: .04em;
+  }
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    font-size: .94rem;
+    color: #f3fbfa;
+  }
+  .contact a { color: inherit; text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  main { padding: 34px 54px 46px; }
+  section { margin: 0 0 27px; }
+  h2 {
+    margin: 0 0 13px;
+    padding-bottom: 7px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--line);
+    font-size: 1.02rem;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+  }
+  p { margin: 0 0 10px; }
+  .summary { color: #344252; max-width: 760px; }
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .skill-panel {
+    padding: 15px 17px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: #fbfcfc;
+  }
+  .skill-panel h3 {
+    margin: 0 0 8px;
+    font-size: .95rem;
+    color: var(--ink);
+  }
+  .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tag {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: var(--accent-light);
+    color: #175a57;
+    font-size: .88rem;
+  }
+  .entry { margin: 0 0 16px; }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 3px 12px;
+  }
+  .entry-title { font-weight: 700; }
+  .date { color: var(--muted); font-size: .91rem; white-space: nowrap; }
+  .institution { color: var(--muted); }
+  .detail { margin-top: 3px; }
+  ul { margin: 7px 0 0; padding-left: 20px; }
+  li { margin: 4px 0; padding-left: 2px; }
+  .project-title { font-weight: 600; }
+  .languages { display: flex; flex-wrap: wrap; gap: 8px; }
+  .language {
+    padding: 6px 12px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: .92rem;
+  }
+  .declaration { color: var(--muted); font-size: .93rem; }
+  .actions {
+    width: min(900px, 100%);
+    margin: 0 auto 14px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .print-btn {
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 17px;
+    color: white;
+    background: var(--accent);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .print-btn:hover { background: #105451; }
+  @media (max-width: 640px) {
+    body { padding: 12px 8px; }
+    .page { border-radius: 9px; }
+    header { padding: 30px 24px 26px; }
+    main { padding: 27px 24px 34px; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .contact { flex-direction: column; gap: 5px; }
+  }
+  @media print {
+    @page { size: A4; margin: 14mm; }
+    body { padding: 0; background: white; color: #111827; }
+    .actions { display: none; }
+    .page {
+      width: 100%;
+      margin: 0;
+      border-radius: 0;
+      box-shadow: none;
+      overflow: visible;
+    }
+    header {
+      padding: 24px 30px 22px;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+    main { padding: 22px 30px 10px; }
+    section { break-inside: avoid; margin-bottom: 19px; }
+    h2 { break-after: avoid; }
+    a { color: inherit; text-decoration: none; }
+    .skill-panel, .tag {
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="actions">
+    <button class="print-btn" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <h1>Arfath Shireen</h1>
+      <p class="headline">MBA Student · Human Resources &amp; Finance</p>
+      <div class="contact">
+        <a href="mailto:arfathshireen@gmail.com">arfathshireen@gmail.com</a>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Professional Summary</h2>
+        <p class="summary">
+          Motivated and enthusiastic MBA student specializing in Human Resources and Finance,
+          seeking opportunities to apply academic knowledge and develop practical HR and business
+          management skills. Interested in gaining hands-on industry experience and contributing
+          to organizational growth while strengthening communication and teamwork abilities.
+        </p>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Core Competencies &amp; Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-panel">
+            <h3>Specialization</h3>
+            <div class="tags">
+              <span class="tag">Human Resources</span>
+              <span class="tag">Finance</span>
+            </div>
+          </div>
+          <div class="skill-panel">
+            <h3>Technical Skills</h3>
+            <div class="tags">
+              <span class="tag">MS Office</span>
+              <span class="tag">Tally ERP.9</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Work Experience &amp; Internships</h2>
+        <p class="institution">No work experience or internship details were listed in the provided résumé.</p>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="entry">
+          <p class="project-title">A Study on Influence of Social Media Marketing on Brand Image of MAMAEARTH</p>
+          <p class="institution">Project Report</p>
+        </div>
+        <div class="entry">
+          <p class="project-title">A Study on Problems and Prospects of Women Entrepreneurs in India, with Special Reference to Shivamogga District</p>
+          <p class="institution">Societal Project Report</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-title">Master of Business Administration (MBA) — HR &amp; Finance</span>
+            <span class="date">2025–2027</span>
+          </div>
+          <p class="institution">JNNCE, Shimoga · Affiliated to Visvesvaraya Technological University (VTU)</p>
+          <p class="detail">Currently pursuing · Second year</p>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-title">Bachelor of Commerce (B.Com)</span>
+            <span class="date">2022–2025</span>
+          </div>
+          <p class="institution">Kamala Nehru Memorial National College, Shimoga · Affiliated to Kuvempu University</p>
+          <p class="detail">77.02%</p>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-title">Pre-University Course (PUC)</span>
+            <span class="date">2020–2022</span>
+          </div>
+          <p class="institution">Kasturba Girls PU College, Shimoga</p>
+          <p class="detail">66.83%</p>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-title">SSLC</span>
+            <span class="date">2020</span>
+          </div>
+          <p class="institution">AL Hilal English High School, Shimoga</p>
+          <p class="detail">70.24%</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading">Certifications</h2>
+        <ul>
+          <li>Employability Skill Training Programme — Mahindra Pride Classroom, Naandi Foundation</li>
+          <li>Soft Skill Development — NPTEL Certification</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="additional-heading">
+        <h2 id="additional-heading">Additional Information</h2>
+        <h3 style="margin:0 0 8px; font-size:.95rem;">Languages</h3>
+        <div class="languages">
+          <span class="language">English</span>
+          <span class="language">Kannada</span>
+          <span class="language">Urdu</span>
+          <span class="language">Hindi</span>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
